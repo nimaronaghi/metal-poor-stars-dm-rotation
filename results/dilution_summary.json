@@ -1,0 +1,15 @@
+{
+ "median_f": 0.5388533441842561,
+ "f_p16": 0.3926423879826816,
+ "f_p84": 0.6280649154870052,
+ "torus_regression_slope": 0.6314512044488602,
+ "median_w1_stars": 20.425923133087046,
+ "median_w1_mixture": 5.4944918759567,
+ "median_w1_gaussian": 6.455478204842415,
+ "galaxies_mixture_better_w1": 10,
+ "galaxies_mixture_better_heldout_loglike": 14,
+ "median_heldout_loglike_difference_per_particle": 0.0020834019781288404,
+ "spearman_f_vs_ratio_of_means": 0.24019607843137256,
+ "all_converged": true,
+ "median_f_se_joint_over_conditional": 1.1801760506628314
+}

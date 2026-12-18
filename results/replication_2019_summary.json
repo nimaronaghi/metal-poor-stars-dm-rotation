@@ -1,0 +1,422 @@
+{
+ "host_bound": {
+  "[Fe/H]<-1, [a/Fe]>0.2": {
+   "rejected": {
+    "v_R": "2/17",
+    "v_phi": "9/17",
+    "v_z": "5/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 128.0,
+   "n_star_range": [
+    16,
+    253
+   ],
+   "median_v_phi_ks_D": 0.12402942757074298,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 17,
+    "median": 0.23,
+    "p16": 0.09960000000000001,
+    "p84": 0.6951999999999998
+   },
+   "faster_than_dm": "14/17",
+   "cross_galaxy_r_of_means": 0.8904975380717798,
+   "cross_galaxy_slope": 0.6676405614513007,
+   "reliability_of_stellar_means_approx": 0.8674071551739333,
+   "slope_corrected_for_sampling_noise_approx": 0.7696968574318767,
+   "overlap_hosts_v_phi_rejected": "3/4"
+  },
+  "[Fe/H]<-2, [a/Fe]>0.2": {
+   "rejected": {
+    "v_R": "2/17",
+    "v_phi": "2/17",
+    "v_z": "2/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 20.0,
+   "n_star_range": [
+    5,
+    40
+   ],
+   "median_v_phi_ks_D": 0.21483699395423586,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 17,
+    "median": 0.075,
+    "p16": 0.03,
+    "p84": 0.1022
+   },
+   "faster_than_dm": "9/17",
+   "cross_galaxy_r_of_means": 0.6804566706927152,
+   "cross_galaxy_slope": 0.35602054217825524,
+   "reliability_of_stellar_means_approx": 0.6302941053983049,
+   "slope_corrected_for_sampling_noise_approx": 0.5648482813483927,
+   "overlap_hosts_v_phi_rejected": "0/4"
+  },
+  "[Fe/H]<-3, [a/Fe]>0.2": {
+   "rejected": {
+    "v_R": "1/9",
+    "v_phi": "2/9",
+    "v_z": "1/9"
+   },
+   "n_galaxies_with_5_stars": 9,
+   "median_n_star": 5.0,
+   "n_star_range": [
+    2,
+    15
+   ],
+   "median_v_phi_ks_D": 0.3303846153846154,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 9,
+    "median": 0.045,
+    "p16": 0.0364,
+    "p84": 0.0766
+   },
+   "faster_than_dm": "7/9",
+   "cross_galaxy_r_of_means": 0.26620974634059413,
+   "cross_galaxy_slope": 0.053702252024995525,
+   "reliability_of_stellar_means_approx": 0.4624616465014396,
+   "slope_corrected_for_sampling_noise_approx": 0.11612260699077961,
+   "overlap_hosts_v_phi_rejected": "1/3"
+  },
+  "[Fe/H]<-1": {
+   "rejected": {
+    "v_R": "13/17",
+    "v_phi": "17/17",
+    "v_z": "17/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 1239.0,
+   "n_star_range": [
+    342,
+    1856
+   ],
+   "median_v_phi_ks_D": 0.0907513801818568,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 0,
+    "median": null,
+    "p16": null,
+    "p84": null
+   },
+   "faster_than_dm": "16/17",
+   "cross_galaxy_r_of_means": 0.9633072128221372,
+   "cross_galaxy_slope": 0.6511777590452564,
+   "reliability_of_stellar_means_approx": 0.9890447554196901,
+   "slope_corrected_for_sampling_noise_approx": 0.6583905889768724,
+   "overlap_hosts_v_phi_rejected": "4/4"
+  },
+  "[Fe/H]<-2": {
+   "rejected": {
+    "v_R": "1/17",
+    "v_phi": "3/17",
+    "v_z": "1/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 81.0,
+   "n_star_range": [
+    22,
+    107
+   ],
+   "median_v_phi_ks_D": 0.10739436619718308,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 17,
+    "median": 0.225,
+    "p16": 0.1018,
+    "p84": 0.36499999999999994
+   },
+   "faster_than_dm": "14/17",
+   "cross_galaxy_r_of_means": 0.9363139394112435,
+   "cross_galaxy_slope": 0.5069589027648318,
+   "reliability_of_stellar_means_approx": 0.8730014048693207,
+   "slope_corrected_for_sampling_noise_approx": 0.5807080033745402,
+   "overlap_hosts_v_phi_rejected": "1/4"
+  },
+  "[Fe/H]<-3": {
+   "rejected": {
+    "v_R": "0/14",
+    "v_phi": "1/14",
+    "v_z": "0/14"
+   },
+   "n_galaxies_with_5_stars": 14,
+   "median_n_star": 9.0,
+   "n_star_range": [
+    4,
+    20
+   ],
+   "median_v_phi_ks_D": 0.29691974561160606,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 14,
+    "median": 0.045,
+    "p16": 0.025400000000000002,
+    "p84": 0.06
+   },
+   "faster_than_dm": "7/14",
+   "cross_galaxy_r_of_means": 0.7606519070833032,
+   "cross_galaxy_slope": 0.2888692752654541,
+   "reliability_of_stellar_means_approx": 0.5154926700896669,
+   "slope_corrected_for_sampling_noise_approx": 0.5603751363044734,
+   "overlap_hosts_v_phi_rejected": "1/3"
+  },
+  "T_form<1 Gyr": {
+   "rejected": {
+    "v_R": "7/17",
+    "v_phi": "12/17",
+    "v_z": "11/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 139.0,
+   "n_star_range": [
+    29,
+    304
+   ],
+   "median_v_phi_ks_D": 0.1486289147919252,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 17,
+    "median": 0.34,
+    "p16": 0.1358,
+    "p84": 0.7825999999999999
+   },
+   "faster_than_dm": "13/17",
+   "cross_galaxy_r_of_means": 0.8965812522091837,
+   "cross_galaxy_slope": 0.5252741058953112,
+   "reliability_of_stellar_means_approx": 0.9291384250464667,
+   "slope_corrected_for_sampling_noise_approx": 0.5653346064866943,
+   "overlap_hosts_v_phi_rejected": "4/4"
+  },
+  "T_form<3 Gyr": {
+   "rejected": {
+    "v_R": "17/17",
+    "v_phi": "17/17",
+    "v_z": "17/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 3561.0,
+   "n_star_range": [
+    282,
+    6744
+   ],
+   "median_v_phi_ks_D": 0.14295322505298666,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 1,
+    "median": null,
+    "p16": null,
+    "p84": null
+   },
+   "faster_than_dm": "16/17",
+   "cross_galaxy_r_of_means": 0.7049024715961305,
+   "cross_galaxy_slope": 0.38454694103326736,
+   "reliability_of_stellar_means_approx": 0.9974463731904072,
+   "slope_corrected_for_sampling_noise_approx": 0.3855314444657963,
+   "overlap_hosts_v_phi_rejected": "4/4"
+  }
+ },
+ "all": {
+  "[Fe/H]<-1, [a/Fe]>0.2": {
+   "rejected": {
+    "v_R": "3/17",
+    "v_phi": "10/17",
+    "v_z": "5/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 128.0,
+   "n_star_range": [
+    16,
+    253
+   ],
+   "median_v_phi_ks_D": 0.14011203286118473,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 17,
+    "median": 0.28,
+    "p16": 0.0978,
+    "p84": 0.7793999999999999
+   },
+   "faster_than_dm": "14/17",
+   "cross_galaxy_r_of_means": 0.9303824333913832,
+   "cross_galaxy_slope": 0.6136461287368735,
+   "reliability_of_stellar_means_approx": 0.899378554119577,
+   "slope_corrected_for_sampling_noise_approx": 0.6823001570652152,
+   "overlap_hosts_v_phi_rejected": "3/4"
+  },
+  "[Fe/H]<-2, [a/Fe]>0.2": {
+   "rejected": {
+    "v_R": "2/17",
+    "v_phi": "2/17",
+    "v_z": "2/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 20.0,
+   "n_star_range": [
+    5,
+    40
+   ],
+   "median_v_phi_ks_D": 0.2223449077437164,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 17,
+    "median": 0.085,
+    "p16": 0.04,
+    "p84": 0.13199999999999998
+   },
+   "faster_than_dm": "10/17",
+   "cross_galaxy_r_of_means": 0.786322276390184,
+   "cross_galaxy_slope": 0.37613099633385516,
+   "reliability_of_stellar_means_approx": 0.6967632854964168,
+   "slope_corrected_for_sampling_noise_approx": 0.5398260846449113,
+   "overlap_hosts_v_phi_rejected": "0/4"
+  },
+  "[Fe/H]<-3, [a/Fe]>0.2": {
+   "rejected": {
+    "v_R": "1/9",
+    "v_phi": "2/9",
+    "v_z": "1/9"
+   },
+   "n_galaxies_with_5_stars": 9,
+   "median_n_star": 5.0,
+   "n_star_range": [
+    2,
+    15
+   ],
+   "median_v_phi_ks_D": 0.3303846153846154,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 9,
+    "median": 0.05,
+    "p16": 0.024200000000000003,
+    "p84": 0.08439999999999999
+   },
+   "faster_than_dm": "7/9",
+   "cross_galaxy_r_of_means": 0.26620974634059413,
+   "cross_galaxy_slope": 0.053702252024995525,
+   "reliability_of_stellar_means_approx": 0.4624616465014396,
+   "slope_corrected_for_sampling_noise_approx": 0.11612260699077961,
+   "overlap_hosts_v_phi_rejected": "1/3"
+  },
+  "[Fe/H]<-1": {
+   "rejected": {
+    "v_R": "13/17",
+    "v_phi": "17/17",
+    "v_z": "17/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 1239.0,
+   "n_star_range": [
+    342,
+    1856
+   ],
+   "median_v_phi_ks_D": 0.0907513801818568,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 0,
+    "median": null,
+    "p16": null,
+    "p84": null
+   },
+   "faster_than_dm": "16/17",
+   "cross_galaxy_r_of_means": 0.9688525393848868,
+   "cross_galaxy_slope": 0.6160590364123029,
+   "reliability_of_stellar_means_approx": 0.9903789399345309,
+   "slope_corrected_for_sampling_noise_approx": 0.6220437567594355,
+   "overlap_hosts_v_phi_rejected": "4/4"
+  },
+  "[Fe/H]<-2": {
+   "rejected": {
+    "v_R": "2/17",
+    "v_phi": "3/17",
+    "v_z": "1/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 81.0,
+   "n_star_range": [
+    22,
+    107
+   ],
+   "median_v_phi_ks_D": 0.10739436619718308,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 17,
+    "median": 0.15,
+    "p16": 0.0906,
+    "p84": 0.49539999999999995
+   },
+   "faster_than_dm": "14/17",
+   "cross_galaxy_r_of_means": 0.934810220230622,
+   "cross_galaxy_slope": 0.48082444073206304,
+   "reliability_of_stellar_means_approx": 0.887133141645083,
+   "slope_corrected_for_sampling_noise_approx": 0.5419980588713339,
+   "overlap_hosts_v_phi_rejected": "1/4"
+  },
+  "[Fe/H]<-3": {
+   "rejected": {
+    "v_R": "0/14",
+    "v_phi": "2/14",
+    "v_z": "0/14"
+   },
+   "n_galaxies_with_5_stars": 14,
+   "median_n_star": 9.0,
+   "n_star_range": [
+    4,
+    20
+   ],
+   "median_v_phi_ks_D": 0.29691974561160606,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 14,
+    "median": 0.045,
+    "p16": 0.0304,
+    "p84": 0.06
+   },
+   "faster_than_dm": "7/14",
+   "cross_galaxy_r_of_means": 0.7897105988763398,
+   "cross_galaxy_slope": 0.27603798122366985,
+   "reliability_of_stellar_means_approx": 0.6042151555720219,
+   "slope_corrected_for_sampling_noise_approx": 0.4568537857385247,
+   "overlap_hosts_v_phi_rejected": "1/3"
+  },
+  "T_form<1 Gyr": {
+   "rejected": {
+    "v_R": "8/17",
+    "v_phi": "13/17",
+    "v_z": "12/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 139.0,
+   "n_star_range": [
+    29,
+    304
+   ],
+   "median_v_phi_ks_D": 0.1486289147919252,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 17,
+    "median": 0.39,
+    "p16": 0.12739999999999999,
+    "p84": 0.7976
+   },
+   "faster_than_dm": "13/17",
+   "cross_galaxy_r_of_means": 0.9290334732711535,
+   "cross_galaxy_slope": 0.4530819453975271,
+   "reliability_of_stellar_means_approx": 0.9546145935435476,
+   "slope_corrected_for_sampling_noise_approx": 0.4746228985623175,
+   "overlap_hosts_v_phi_rejected": "4/4"
+  },
+  "T_form<3 Gyr": {
+   "rejected": {
+    "v_R": "17/17",
+    "v_phi": "17/17",
+    "v_z": "17/17"
+   },
+   "n_galaxies_with_5_stars": 17,
+   "median_n_star": 3561.0,
+   "n_star_range": [
+    282,
+    6744
+   ],
+   "median_v_phi_ks_D": 0.14295322505298666,
+   "rejection_rate_mp_alternative": {
+    "n_galaxies": 1,
+    "median": null,
+    "p16": null,
+    "p84": null
+   },
+   "faster_than_dm": "16/17",
+   "cross_galaxy_r_of_means": 0.7806211588840107,
+   "cross_galaxy_slope": 0.3987092840632762,
+   "reliability_of_stellar_means_approx": 0.9978213742614452,
+   "slope_corrected_for_sampling_noise_approx": 0.3995798189414291,
+   "overlap_hosts_v_phi_rejected": "4/4"
+  }
+ }
+}

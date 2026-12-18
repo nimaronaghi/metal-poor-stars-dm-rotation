@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or its derived tables, please cite it as below, together with the Auriga papers."
+title: "Do metal-poor stars trace the rotation of the local dark matter? A leave-one-galaxy-out study in the Auriga simulations"
+authors:
+  - family-names: Ronaghi
+    given-names: Nima
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+keywords:
+  - dark matter
+  - direct detection
+  - stellar halo
+  - Auriga simulations
+  - galaxy-grouped cross-validation
+  - machine learning
+references:
+  - type: article
+    authors:
+      - family-names: Grand
+        given-names: Robert J. J.
+    title: "The Auriga Project: the properties and formation mechanisms of disc galaxies across cosmic time"
+    journal: "Monthly Notices of the Royal Astronomical Society"
+    volume: 467
+    start: 179
+    year: 2017
+  - type: article
+    authors:
+      - family-names: Grand
+        given-names: Robert J. J.
+    title: "Overview and public data release of the augmented Auriga Project: cosmological simulations of dwarf and Milky Way-mass galaxies"
+    journal: "Monthly Notices of the Royal Astronomical Society"
+    volume: 532
+    start: 1814
+    year: 2024
+  - type: article
+    authors:
+      - family-names: Bozorgnia
+        given-names: Nassim
+    title: "On the correlation between the local dark matter and stellar velocities"
+    journal: "Journal of Cosmology and Astroparticle Physics"
+    issue: "06"
+    start: "045"
+    year: 2019

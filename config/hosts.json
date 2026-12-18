@@ -1,0 +1,202 @@
+{
+  "description": "Auriga level-4 public-release hosts used in this study. 'primary_snap' is the epoch analysed in the headline calibration; it is the epoch chosen in the authors' earlier Large-Magellanic-Cloud project on Auriga (related publication: Smith-Orlik et al. 2023, JCAP 10, 070; twelve epochs with a massive satellite near pericentre, labelled 'satellite_analogue', and five quiescent 'control' epochs). 'snapshots' lists every epoch with particle data available locally; the extra epochs are used for the multi-epoch robustness test. 'host_subhalo_override' maps snapshot -> Subfind index of the host where it is not the central of FoF group 0 (main-branch identification from the Auriga merger trees used by the authors' group: Au-1 is the central of group 1; Au-30 is subhalo 1 at snapshot 88, mid-merger).",
+  "hosts": [
+    {
+      "halo": 1,
+      "primary_snap": 97,
+      "role": "satellite_analogue",
+      "snapshots": [
+        83,
+        96,
+        97
+      ],
+      "host_subhalo_override": {
+        "83": 328,
+        "96": 360,
+        "97": 349
+      }
+    },
+    {
+      "halo": 6,
+      "primary_snap": 121,
+      "role": "control",
+      "snapshots": [
+        72,
+        86,
+        96,
+        107,
+        121
+      ]
+    },
+    {
+      "halo": 7,
+      "primary_snap": 102,
+      "role": "satellite_analogue",
+      "snapshots": [
+        83,
+        101,
+        102
+      ]
+    },
+    {
+      "halo": 9,
+      "primary_snap": 121,
+      "role": "control",
+      "snapshots": [
+        72,
+        86,
+        96,
+        107,
+        121
+      ]
+    },
+    {
+      "halo": 12,
+      "primary_snap": 100,
+      "role": "satellite_analogue",
+      "snapshots": [
+        86,
+        99,
+        100
+      ]
+    },
+    {
+      "halo": 13,
+      "primary_snap": 87,
+      "role": "satellite_analogue",
+      "snapshots": [
+        68,
+        73,
+        81,
+        82,
+        86,
+        87
+      ]
+    },
+    {
+      "halo": 14,
+      "primary_snap": 114,
+      "role": "satellite_analogue",
+      "snapshots": [
+        70,
+        86,
+        87,
+        96,
+        113,
+        114
+      ]
+    },
+    {
+      "halo": 17,
+      "primary_snap": 84,
+      "role": "satellite_analogue",
+      "snapshots": [
+        69,
+        83,
+        84
+      ]
+    },
+    {
+      "halo": 18,
+      "primary_snap": 121,
+      "role": "control",
+      "snapshots": [
+        72,
+        86,
+        96,
+        107,
+        121
+      ]
+    },
+    {
+      "halo": 19,
+      "primary_snap": 95,
+      "role": "satellite_analogue",
+      "snapshots": [
+        69,
+        74,
+        89,
+        90,
+        94,
+        95
+      ]
+    },
+    {
+      "halo": 21,
+      "primary_snap": 108,
+      "role": "satellite_analogue",
+      "snapshots": [
+        86,
+        107,
+        108
+      ]
+    },
+    {
+      "halo": 22,
+      "primary_snap": 121,
+      "role": "control",
+      "snapshots": [
+        72,
+        86,
+        96,
+        107,
+        121
+      ]
+    },
+    {
+      "halo": 23,
+      "primary_snap": 92,
+      "role": "satellite_analogue",
+      "snapshots": [
+        78,
+        91,
+        92
+      ]
+    },
+    {
+      "halo": 25,
+      "primary_snap": 122,
+      "role": "satellite_analogue",
+      "snapshots": [
+        96,
+        121,
+        122
+      ]
+    },
+    {
+      "halo": 26,
+      "primary_snap": 121,
+      "role": "control",
+      "snapshots": [
+        72,
+        86,
+        96,
+        107,
+        121
+      ]
+    },
+    {
+      "halo": 27,
+      "primary_snap": 89,
+      "role": "satellite_analogue",
+      "snapshots": [
+        73,
+        88,
+        89
+      ]
+    },
+    {
+      "halo": 30,
+      "primary_snap": 89,
+      "role": "satellite_analogue",
+      "snapshots": [
+        72,
+        88,
+        89
+      ],
+      "host_subhalo_override": {
+        "88": 1
+      }
+    }
+  ]
+}

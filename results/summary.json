@@ -1,0 +1,730 @@
+{
+ "settings": {
+  "n_boot": 1000,
+  "n_boot_nested_ridge": 200,
+  "n_perm": 5000,
+  "fast": false
+ },
+ "velocity_zero_offsets_raw_kms": {
+  "inner_dm_vs_inner_stars": {
+   "median": 2.93586,
+   "max": 40.8638,
+   "max_host": 19
+  },
+  "subfind_vs_inner_stars": {
+   "median": 19.5527,
+   "max": 111.081,
+   "max_host": 19
+  }
+ },
+ "scaled_220": {
+  "n_hosts": 17,
+  "n_rows": 136,
+  "pearson_r_rows": 0.8738156225401346,
+  "slope": 0.640633115573886,
+  "intercept": -1.8794484114564611,
+  "host_mean_r": 0.9054621358623333,
+  "models": {
+   "SHM (no rotation)": {
+    "logo_rms": 37.64894355505904,
+    "logo_bias": 25.92404730777251
+   },
+   "Training mean (no stars)": {
+    "logo_rms": 28.21244783826768,
+    "logo_bias": 1.7763568394002505e-15
+   },
+   "Stars = DM (identity)": {
+    "logo_rms": 25.704996192471793,
+    "logo_bias": -17.47598157509645
+   },
+   "Disc only: OLS(v_c, disc v_phi)": {
+    "logo_rms": 25.54032710283144,
+    "logo_bias": -0.38625978459707716
+   },
+   "Control: OLS(<v_phi>, -1<=[Fe/H]<-0.5)": {
+    "logo_rms": 22.808322090126534,
+    "logo_bias": 0.5165597517739249
+   },
+   "Control: ridge(moments, -1<=[Fe/H]<-0.5)": {
+    "logo_rms": 21.10533552091706,
+    "logo_bias": 1.4953619704195082
+   },
+   "OLS(<v_phi>_MP)": {
+    "logo_rms": 14.317088479657459,
+    "logo_bias": -0.0063596551962282425
+   },
+   "Huber(<v_phi>_MP)": {
+    "logo_rms": 14.64177700761814,
+    "logo_bias": 0.6745301422510727
+   },
+   "OLS(<v_phi>_MP, disc)": {
+    "logo_rms": 15.14402652252837,
+    "logo_bias": -0.18869705778469842
+   },
+   "Ridge(MP moments)": {
+    "logo_rms": 13.20458847297051,
+    "logo_bias": -0.5187383796437058
+   },
+   "Ridge(MP moments + disc)": {
+    "logo_rms": 14.275807957321744,
+    "logo_bias": -0.16299401686222198
+   },
+   "GP(<v_phi>_MP)": {
+    "logo_rms": 14.571870386822473,
+    "logo_bias": 0.21989707294848657
+   },
+   "GP, RBF kernel only (<v_phi>_MP)": {
+    "logo_rms": 22.055764180212577,
+    "logo_bias": 1.5876363566774478
+   },
+   "GP(MP moments + disc)": {
+    "logo_rms": 15.902680676962822,
+    "logo_bias": -0.28901649589834133
+   },
+   "Gradient boosting (MP + disc)": {
+    "logo_rms": 20.489209731006206,
+    "logo_bias": -0.021030180718224777
+   },
+   "Random forest (MP + disc)": {
+    "logo_rms": 20.39886853068109,
+    "logo_bias": 0.6119762601820026
+   }
+  },
+  "slope_bootstrap": {
+   "p2.5": 0.48101152829599864,
+   "p16": 0.5637084205605112,
+   "p50": 0.642882136447233,
+   "p84": 0.7048501105422165,
+   "p97.5": 0.7580134439571771
+  },
+  "median_n_star": 1110.665,
+  "convergence_warnings_model_table": 32,
+  "particle_noise_floor_approx": 4.8134402182142715,
+  "rms_after_quadrature_noise_subtraction_approx": 13.48368702543995,
+  "attenuation": {
+   "reliability_approx": 0.9794227015513607,
+   "slope_ols": 0.640633115573886,
+   "slope_corrected_classical_errors": 0.6540925736754443
+  },
+  "between_galaxy_r": 0.9054621358623333,
+  "between_galaxy_slope": 0.5942412130149053,
+  "within_galaxy_r": 0.8468694976047786,
+  "within_galaxy_slope": 0.7293406181720616,
+  "target_var_between": 392.1880516311653,
+  "target_var_within": 353.1986703652293,
+  "galaxy_mean_logo_rms_ols": 9.766815634363146,
+  "galaxy_mean_logo_rms_constant": 21.041471969939398,
+  "partial_r_given_vc": 0.9002963271763289,
+  "r_vc_dm": -0.2288179913404823,
+  "offplane": {
+   "n_galaxies": 17,
+   "r_offplane_mp_vs_local_dm": 0.33731654047295445,
+   "r_offplane_dm_vs_local_dm": 0.6790717115660019,
+   "r_offplane_mp_vs_offplane_dm": 0.8282425338319009,
+   "slope_offplane_dm_on_mp": 0.4626669239236525,
+   "median_offplane_mp_n": 9612.0
+  },
+  "jackknife_se_ols": 2.6217973533117225,
+  "jackknife_se_constant": 6.367045444290735,
+  "permutation": {
+   "whole_galaxy": {
+    "observed": -13.89535935861022,
+    "null_median": 0.5632812755813674,
+    "null_p2.5": -1.1087757670981264,
+    "p_value": 0.0001999600079984003,
+    "n_perm": 5000,
+    "min_attainable_p": 0.0001999600079984003
+   },
+   "stratified": {
+    "observed": -13.89535935861022,
+    "null_median": 0.5977671927238273,
+    "null_p2.5": -1.6343737851391127,
+    "p_value": 0.0001999600079984003,
+    "n_perm": 5000,
+    "min_attainable_p": 0.0001999600079984003
+   },
+   "phase": {
+    "observed": -13.89535935861022,
+    "null_median": -2.6114363814534958,
+    "null_p2.5": -12.453980051958807,
+    "p_value": 0.0001999600079984003,
+    "n_perm": 5000,
+    "min_attainable_p": 0.0001999600079984003
+   },
+   "conditional": {
+    "observed": -10.396300580303063,
+    "null_median": 0.43943975440828353,
+    "null_p2.5": -1.024950611500627,
+    "p_value": 0.0001999600079984003,
+    "n_perm": 5000,
+    "min_attainable_p": 0.0001999600079984003
+   }
+  },
+  "harmonic_decomposition": {
+   "first_harmonic_fraction_of_within_dm_variance": 0.5218325387183788,
+   "first_harmonic_fraction_of_within_covariance": 0.5758519659527365,
+   "logo_rms_ols_harmonic_removed": 12.715904336965629,
+   "logo_rms_constant_harmonic_removed": 24.73118788490216
+  },
+  "bootstrap": {
+   "zero": {
+    "p2.5": 24.264251876264368,
+    "p16": 30.592946261381595,
+    "p50": 37.06645013681552,
+    "p84": 43.855148948746425,
+    "p97.5": 49.61810061684766
+   },
+   "constant": {
+    "p2.5": 18.141767717418027,
+    "p16": 22.367286060362556,
+    "p50": 28.162325986676535,
+    "p84": 34.05995138909005,
+    "p97.5": 39.616696898262184
+   },
+   "identity": {
+    "p2.5": 17.56118287843654,
+    "p16": 21.627645540522046,
+    "p50": 25.468447054569964,
+    "p84": 28.93192236805284,
+    "p97.5": 32.371391518312414
+   },
+   "disc_ols": {
+    "p2.5": 14.908826150530794,
+    "p16": 19.886209950310594,
+    "p50": 26.100427895234894,
+    "p84": 32.81805206207874,
+    "p97.5": 39.21061396821736
+   },
+   "control_ols": {
+    "p2.5": 14.182866007429949,
+    "p16": 17.668848309908054,
+    "p50": 23.174975337949274,
+    "p84": 29.050944260207213,
+    "p97.5": 34.844963628569374
+   },
+   "ols": {
+    "p2.5": 9.22170877445769,
+    "p16": 11.882821945383427,
+    "p50": 14.495446419257846,
+    "p84": 17.141238058116194,
+    "p97.5": 19.756031930575748
+   },
+   "ridge_mp_rich": {
+    "p2.5": 9.79339032471094,
+    "p16": 11.915333510667216,
+    "p50": 14.174962166335593,
+    "p84": 16.77312376086498,
+    "p97.5": 20.107210213524098
+   },
+   "control_ridge": {
+    "p2.5": 15.312830157124118,
+    "p16": 19.66506798965965,
+    "p50": 24.142094028961495,
+    "p84": 29.52248720851045,
+    "p97.5": 34.64381875044098
+   }
+  },
+  "bootstrap_paired_differences": {
+   "constant_minus_ols": {
+    "p2.5": 6.108893013163412,
+    "p16": 9.513210937314216,
+    "p50": 13.646615987011693,
+    "p84": 17.678539132165803,
+    "p97.5": 22.27278511923668,
+    "fraction_positive": 1.0
+   },
+   "disc_minus_ols": {
+    "p2.5": 3.933150857085084,
+    "p16": 7.261676669427267,
+    "p50": 11.596967423879004,
+    "p84": 16.37381745435414,
+    "p97.5": 22.11259459540462,
+    "fraction_positive": 0.998
+   },
+   "control_minus_ols": {
+    "p2.5": 2.1313548478298427,
+    "p16": 5.046962545815497,
+    "p50": 8.49315069401629,
+    "p84": 12.971772819213314,
+    "p97.5": 18.270285117888776,
+    "fraction_positive": 0.996
+   },
+   "ridge_minus_ols": {
+    "p2.5": -2.5057412583967795,
+    "p16": -0.8070540235317177,
+    "p50": 0.27360543640601787,
+    "p84": 1.5384732600037305,
+    "p97.5": 3.5661384544385974,
+    "fraction_ridge_better": 0.395,
+    "n_boot": 200
+   },
+   "control_ridge_minus_ols": {
+    "p2.5": 3.407142907862302,
+    "p16": 6.322755592852275,
+    "p50": 10.112661088091208,
+    "p84": 14.531965159858514,
+    "p97.5": 19.645639883877735,
+    "fraction_positive": 1.0,
+    "n_boot": 200
+   },
+   "control_ridge_minus_ridge_mp_rich": {
+    "p2.5": 2.5928664516239124,
+    "p16": 6.094222213450712,
+    "p50": 9.739118610338547,
+    "p84": 14.159956672842442,
+    "p97.5": 19.20405099296447,
+    "fraction_positive": 1.0,
+    "n_boot": 200
+   }
+  },
+  "intervals": {
+   "ols_68": {
+    "coverage": 0.6764705882352942,
+    "mean_half_width": 11.32899214319896,
+    "half_width_range": [
+     10.452543096430617,
+     12.089493566527803
+    ],
+    "galaxies_all_observers_covered": 8,
+    "galaxies_no_observer_covered": 2,
+    "per_galaxy_coverage": {
+     "1": 1.0,
+     "6": 1.0,
+     "7": 0.75,
+     "9": 1.0,
+     "12": 0.0,
+     "13": 1.0,
+     "14": 1.0,
+     "17": 0.0,
+     "18": 0.25,
+     "19": 0.125,
+     "21": 0.625,
+     "22": 1.0,
+     "23": 1.0,
+     "25": 0.5,
+     "26": 1.0,
+     "27": 0.625,
+     "30": 0.625
+    }
+   },
+   "ols_90": {
+    "coverage": 0.8897058823529411,
+    "mean_half_width": 20.970230473387502,
+    "half_width_range": [
+     17.402543298907972,
+     23.195637375364832
+    ],
+    "galaxies_all_observers_covered": 12,
+    "galaxies_no_observer_covered": 0,
+    "per_galaxy_coverage": {
+     "1": 1.0,
+     "6": 1.0,
+     "7": 0.75,
+     "9": 1.0,
+     "12": 0.875,
+     "13": 1.0,
+     "14": 1.0,
+     "17": 0.25,
+     "18": 1.0,
+     "19": 0.375,
+     "21": 1.0,
+     "22": 1.0,
+     "23": 1.0,
+     "25": 1.0,
+     "26": 1.0,
+     "27": 1.0,
+     "30": 0.875
+    }
+   },
+   "constant_68": {
+    "coverage": 0.6985294117647058,
+    "mean_half_width": 23.61973538586629,
+    "half_width_range": [
+     20.931641365786646,
+     25.230724229954678
+    ],
+    "galaxies_all_observers_covered": 8,
+    "galaxies_no_observer_covered": 1,
+    "per_galaxy_coverage": {
+     "1": 0.375,
+     "6": 1.0,
+     "7": 0.5,
+     "9": 1.0,
+     "12": 1.0,
+     "13": 1.0,
+     "14": 0.75,
+     "17": 0.75,
+     "18": 1.0,
+     "19": 0.625,
+     "21": 0.0,
+     "22": 1.0,
+     "23": 1.0,
+     "25": 0.25,
+     "26": 0.125,
+     "27": 1.0,
+     "30": 0.5
+    }
+   },
+   "constant_90": {
+    "coverage": 0.875,
+    "mean_half_width": 33.836349143085,
+    "half_width_range": [
+     32.09469858371172,
+     34.739392015733884
+    ],
+    "galaxies_all_observers_covered": 10,
+    "galaxies_no_observer_covered": 0,
+    "per_galaxy_coverage": {
+     "1": 0.75,
+     "6": 1.0,
+     "7": 0.5,
+     "9": 1.0,
+     "12": 1.0,
+     "13": 1.0,
+     "14": 0.875,
+     "17": 1.0,
+     "18": 1.0,
+     "19": 0.625,
+     "21": 0.375,
+     "22": 1.0,
+     "23": 1.0,
+     "25": 0.875,
+     "26": 1.0,
+     "27": 1.0,
+     "30": 0.875
+    }
+   },
+   "disc_ols_68": {
+    "coverage": 0.7058823529411765,
+    "mean_half_width": 19.18949410915293,
+    "half_width_range": [
+     16.507621156595327,
+     20.849506114067836
+    ],
+    "galaxies_all_observers_covered": 8,
+    "galaxies_no_observer_covered": 2,
+    "per_galaxy_coverage": {
+     "1": 0.75,
+     "6": 1.0,
+     "7": 0.5,
+     "9": 0.5,
+     "12": 1.0,
+     "13": 1.0,
+     "14": 1.0,
+     "17": 0.625,
+     "18": 1.0,
+     "19": 0.25,
+     "21": 0.0,
+     "22": 0.5,
+     "23": 0.875,
+     "25": 1.0,
+     "26": 1.0,
+     "27": 1.0,
+     "30": 0.0
+    }
+   },
+   "disc_ols_90": {
+    "coverage": 0.9044117647058824,
+    "mean_half_width": 31.220871319951737,
+    "half_width_range": [
+     26.40892692223067,
+     39.05368104325979
+    ],
+    "galaxies_all_observers_covered": 14,
+    "galaxies_no_observer_covered": 0,
+    "per_galaxy_coverage": {
+     "1": 1.0,
+     "6": 1.0,
+     "7": 0.625,
+     "9": 1.0,
+     "12": 1.0,
+     "13": 1.0,
+     "14": 1.0,
+     "17": 1.0,
+     "18": 1.0,
+     "19": 0.375,
+     "21": 1.0,
+     "22": 1.0,
+     "23": 1.0,
+     "25": 1.0,
+     "26": 1.0,
+     "27": 1.0,
+     "30": 0.375
+    }
+   },
+   "ridge_mp_rich_68": {
+    "coverage": 0.6911764705882353,
+    "mean_half_width": 10.187875090283832,
+    "half_width_range": [
+     9.610533299072475,
+     10.82076801738428
+    ],
+    "galaxies_all_observers_covered": 3,
+    "galaxies_no_observer_covered": 1,
+    "per_galaxy_coverage": {
+     "1": 0.875,
+     "6": 0.875,
+     "7": 0.5,
+     "9": 1.0,
+     "12": 0.0,
+     "13": 0.875,
+     "14": 0.875,
+     "17": 0.375,
+     "18": 0.375,
+     "19": 0.125,
+     "21": 0.625,
+     "22": 1.0,
+     "23": 0.75,
+     "25": 0.875,
+     "26": 0.875,
+     "27": 1.0,
+     "30": 0.75
+    }
+   },
+   "ridge_mp_rich_90": {
+    "coverage": 0.875,
+    "mean_half_width": 19.583206117575756,
+    "half_width_range": [
+     15.875930705726933,
+     21.506367675863054
+    ],
+    "galaxies_all_observers_covered": 12,
+    "galaxies_no_observer_covered": 0,
+    "per_galaxy_coverage": {
+     "1": 1.0,
+     "6": 1.0,
+     "7": 0.625,
+     "9": 1.0,
+     "12": 0.875,
+     "13": 1.0,
+     "14": 1.0,
+     "17": 0.375,
+     "18": 1.0,
+     "19": 0.125,
+     "21": 1.0,
+     "22": 1.0,
+     "23": 1.0,
+     "25": 1.0,
+     "26": 1.0,
+     "27": 1.0,
+     "30": 0.875
+    }
+   }
+  },
+  "hosts_improved_by_stars": 14,
+  "hosts_improved_vs_disc_baseline": 13,
+  "spearman_rms_ols_vs_diagnostics": {
+   "dm_ball_vphi_azstd": {
+    "rho": 0.47058823529411764,
+    "p": 0.05659410879699636
+   },
+   "dm_torus_bulk_inplane": {
+    "rho": 0.4607843137254902,
+    "p": 0.06267762211132859
+   },
+   "sat_tidal": {
+    "rho": 0.47794117647058826,
+    "p": 0.05232854189081122
+   },
+   "axis_tilt_5_vs_10kpc_deg": {
+    "rho": 0.4558823529411765,
+    "p": 0.06589472039088745
+   },
+   "vel_offset_dm10": {
+    "rho": 0.5122549019607844,
+    "p": 0.035526524116891015
+   },
+   "a": {
+    "rho": -0.27687020313611643,
+    "p": 0.2820070605037166
+   },
+   "dm_ball_vphi_azstd_without_au7_19_30": {
+    "rho": 0.054945054945054944,
+    "p": 0.8520077036323678
+   }
+  },
+  "calm_vs_perturbed_by_threshold": {
+   "6": {
+    "n_perturbed": 7,
+    "rms_ols_calm": 8.664773175409868,
+    "rms_const_calm": 18.711489324829497,
+    "rms_ols_perturbed": 19.762375657043584,
+    "rms_const_perturbed": 37.85275852172182,
+    "perturbed_hosts": [
+     1,
+     7,
+     13,
+     17,
+     19,
+     25,
+     30
+    ]
+   },
+   "8": {
+    "n_perturbed": 4,
+    "rms_ols_calm": 8.6205061623878,
+    "rms_const_calm": 20.008624507737327,
+    "rms_ols_perturbed": 25.092691857584885,
+    "rms_const_perturbed": 45.62491619298445,
+    "perturbed_hosts": [
+     7,
+     17,
+     19,
+     30
+    ]
+   },
+   "10": {
+    "n_perturbed": 3,
+    "rms_ols_calm": 10.166868596912053,
+    "rms_const_calm": 19.889780327399254,
+    "rms_ols_perturbed": 26.061020344232592,
+    "rms_const_perturbed": 51.61579396802168,
+    "perturbed_hosts": [
+     7,
+     19,
+     30
+    ]
+   },
+   "12": {
+    "n_perturbed": 3,
+    "rms_ols_calm": 10.166868596912053,
+    "rms_const_calm": 19.889780327399254,
+    "rms_ols_perturbed": 26.061020344232592,
+    "rms_const_perturbed": 51.61579396802168,
+    "perturbed_hosts": [
+     7,
+     19,
+     30
+    ]
+   },
+   "15": {
+    "n_perturbed": 2,
+    "rms_ols_calm": 10.828702125402112,
+    "rms_const_calm": 20.149528472583505,
+    "rms_ols_perturbed": 29.37457690991874,
+    "rms_const_perturbed": 60.99575869044816,
+    "perturbed_hosts": [
+     7,
+     19
+    ]
+   }
+  },
+  "share_of_squared_error_au7_19_30": 0.5847170341845348
+ },
+ "raw": {
+  "n_hosts": 17,
+  "n_rows": 136,
+  "pearson_r_rows": 0.8705937893815141,
+  "slope": 0.6222503474648268,
+  "intercept": -1.1468407086153538,
+  "host_mean_r": 0.8955381059379176,
+  "models": {
+   "SHM (no rotation)": {
+    "logo_rms": 35.996623386661625,
+    "logo_bias": 25.416285867647062
+   },
+   "Training mean (no stars)": {
+    "logo_rms": 26.3699750940225,
+    "logo_bias": 2.0898315757650005e-16
+   },
+   "Stars = DM (identity)": {
+    "logo_rms": 25.24131322097878,
+    "logo_bias": -17.27252368382353
+   },
+   "Disc only: OLS(v_c, disc v_phi)": {
+    "logo_rms": 24.923365350440108,
+    "logo_bias": -0.9034728523377863
+   },
+   "Control: OLS(<v_phi>, -1<=[Fe/H]<-0.5)": {
+    "logo_rms": 23.028213347373104,
+    "logo_bias": -0.07837736046592463
+   },
+   "OLS(<v_phi>_MP)": {
+    "logo_rms": 13.76100475297719,
+    "logo_bias": -0.10227857954857644
+   },
+   "Ridge(MP moments)": {
+    "logo_rms": 12.921959198968413,
+    "logo_bias": -0.9157916307051975
+   }
+  },
+  "slope_bootstrap": {
+   "p2.5": 0.4598836254800246,
+   "p16": 0.5405088649701073,
+   "p50": 0.6254523718750937,
+   "p84": 0.700429885958911,
+   "p97.5": 0.756011285687095
+  },
+  "median_n_star": 1110.665,
+  "convergence_warnings_model_table": 0,
+  "particle_noise_floor_approx": 4.567429534944176,
+  "rms_after_quadrature_noise_subtraction_approx": 12.98090286747345,
+  "attenuation": {
+   "reliability_approx": 0.9798400820324348,
+   "slope_ols": 0.6222503474648268,
+   "slope_corrected_classical_errors": 0.635052963106105
+  },
+  "between_galaxy_r": 0.8955381059379176,
+  "between_galaxy_slope": 0.5730633530112029,
+  "within_galaxy_r": 0.8528151649649948,
+  "within_galaxy_slope": 0.7264311361439661,
+  "target_var_between": 353.7941606723328,
+  "target_var_within": 295.9751472628663,
+  "galaxy_mean_logo_rms_ols": 9.98010691481775,
+  "galaxy_mean_logo_rms_constant": 19.985005358930998,
+  "partial_r_given_vc": 0.8961546800192655,
+  "r_vc_dm": -0.10827570762127219,
+  "offplane": {
+   "n_galaxies": 17,
+   "r_offplane_mp_vs_local_dm": 0.3076961050368017,
+   "r_offplane_dm_vs_local_dm": 0.6512147610031592,
+   "r_offplane_mp_vs_offplane_dm": 0.8134348343803139,
+   "slope_offplane_dm_on_mp": 0.48346350896997253,
+   "median_offplane_mp_n": 9612.0
+  },
+  "jackknife_se_ols": 2.630655644183346,
+  "jackknife_se_constant": 5.639412136698961,
+  "permutation": {
+   "whole_galaxy": {
+    "observed": -12.60897034104531,
+    "null_median": 0.5441261259779431,
+    "null_p2.5": -1.145645851493102,
+    "p_value": 0.0001999600079984003,
+    "n_perm": 5000,
+    "min_attainable_p": 0.0001999600079984003
+   },
+   "stratified": {
+    "observed": -12.60897034104531,
+    "null_median": 0.5777275913104365,
+    "null_p2.5": -1.600101979579531,
+    "p_value": 0.0001999600079984003,
+    "n_perm": 5000,
+    "min_attainable_p": 0.0001999600079984003
+   },
+   "phase": {
+    "observed": -12.60897034104531,
+    "null_median": -2.676313269591038,
+    "null_p2.5": -11.34534178978628,
+    "p_value": 0.0001999600079984003,
+    "n_perm": 5000,
+    "min_attainable_p": 0.0001999600079984003
+   },
+   "conditional": {
+    "observed": -10.53983327915332,
+    "null_median": 0.49695409309157235,
+    "null_p2.5": -1.1738291164344956,
+    "p_value": 0.0001999600079984003,
+    "n_perm": 5000,
+    "min_attainable_p": 0.0001999600079984003
+   }
+  }
+ },
+ "convergence_warnings_matched_grid": 91,
+ "epoch_transfer": {
+  "n_hosts": 17,
+  "n_rows": 424,
+  "logo_rms_ols": 12.600343308583268,
+  "logo_rms_constant": 23.923747662458744,
+  "max_redshift": 1.4719739948335744
+ }
+}

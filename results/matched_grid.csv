@@ -1,0 +1,16 @@
+family,features,n_features,logo_rms,logo_rms_without_au7_au19
+linear (OLS / nested ridge),mp_mean,1,14.32,10.29
+linear (OLS / nested ridge),mp_rich,11,13.2,10.78
+linear (OLS / nested ridge),mp_rich_disc,13,14.28,11.46
+"GP, linear + RBF",mp_mean,1,14.57,11.22
+"GP, linear + RBF",mp_rich,11,15.35,12.07
+"GP, linear + RBF",mp_rich_disc,13,15.9,12.15
+"GP, RBF only",mp_mean,1,22.06,11.04
+"GP, RBF only",mp_rich,11,22.17,16.04
+"GP, RBF only",mp_rich_disc,13,24.8,13.29
+gradient boosting (nested),mp_mean,1,20.57,12.14
+gradient boosting (nested),mp_rich,11,21.33,12.37
+gradient boosting (nested),mp_rich_disc,13,20.49,11.71
+random forest (nested),mp_mean,1,20.61,12.04
+random forest (nested),mp_rich,11,20.12,11.55
+random forest (nested),mp_rich_disc,13,20.4,11.73

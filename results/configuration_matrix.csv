@@ -1,0 +1,10 @@
+analysis,velocity_zero,volume,stars,metallicity,weighting,units,median_n_star,ks_vphi_rejected_p05,r_of_means,slope_of_means
+Fig. 2: torus distributions,inner-DM (r<10 kpc),"torus 7<R<9, |z|<2 kpc","all particles, no membership cut",true [Fe/H]<-1,number,raw,1224,17/17,0.9573,0.6054
+Fig. 2: torus distributions,inner-DM (r<10 kpc),"torus 7<R<9, |z|<2 kpc","all particles, no membership cut",true [Fe/H]<-2,number,raw,83,2/17,0.9113,0.4667
+"torus distributions, stellar frame",inner stars (r<10 kpc),"torus 7<R<9, |z|<2 kpc","all particles, no membership cut",true [Fe/H]<-1,number,raw,1224,17/17,0.9646,0.6214
+"torus distributions, stellar frame",inner stars (r<10 kpc),"torus 7<R<9, |z|<2 kpc","all particles, no membership cut",true [Fe/H]<-2,number,raw,83,3/17,0.9283,0.5083
+Fig. 3: Bozorgnia et al. (2019) configuration,DM shrinking sphere,"torus 7<R<9, |z|<2 kpc",host-bound (Subfind),true [Fe/H]<-1,number,raw,1239,17/17,0.9633,0.6512
+Fig. 3: Bozorgnia et al. (2019) configuration,DM shrinking sphere,"torus 7<R<9, |z|<2 kpc",host-bound (Subfind),"true [Fe/H]<-1, [a/Fe]>0.2",number,raw,128,9/17,0.8905,0.6676
+Fig. 3: Bozorgnia et al. (2019) configuration,DM shrinking sphere,"torus 7<R<9, |z|<2 kpc",host-bound (Subfind),"true [Fe/H]<-2, [a/Fe]>0.2",number,raw,20,2/17,0.6805,0.356
+Fig. 4: mixture fits,inner stars (r<10 kpc),"torus 7<R<9, |z|<2 kpc","all particles, no membership cut",true [Fe/H]<-1,V-band luminosity,220/v_c,1224,not tested,0.9741,0.6315
+Fig. 5: headline calibration (per observer),inner stars (r<10 kpc),"stars d<4 kpc, DM ball d<2.5 kpc","all particles, no membership cut",observed [Fe/H]<-1 (0.2 dex errors),V-band luminosity,220/v_c,1111,not tested,0.8738,0.6406

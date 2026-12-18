@@ -1,0 +1,1383 @@
+{
+ "_moment_logo_rms": {
+  "t_vphi": {
+   "training_mean": 27.99116188711897,
+   "disc_only": 25.25183035157016,
+   "stars_only": 14.312374130886251,
+   "stars_plus_disc": 15.68260995564321
+  },
+  "t_sigR": {
+   "training_mean": 18.122039608093758,
+   "disc_only": 17.779826096836473,
+   "stars_only": 9.81121502236615,
+   "stars_plus_disc": 7.91474105608985
+  },
+  "t_sigphi": {
+   "training_mean": 17.99741533029143,
+   "disc_only": 19.35999696069283,
+   "stars_only": 12.779626392948286,
+   "stars_plus_disc": 13.148900314048994
+  },
+  "t_sigz": {
+   "training_mean": 14.348730941393205,
+   "disc_only": 12.771218447467781,
+   "stars_only": 15.36449189446142,
+   "stars_plus_disc": 12.282911209708907
+  }
+ },
+ "_contributing_dm_particles_10gev": {
+  "min": 10,
+  "median": 75.0,
+  "max": 629
+ },
+ "_max_observer_frame_speed": 992.5542736510527,
+ "true shape, no rotation": {
+  "10": {
+   "rms": 1.140066897518026,
+   "median_abs": 0.39268329347974107,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.5430627054533768,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.7370125432076492
+  },
+  "20": {
+   "rms": 0.19718024534327933,
+   "median_abs": 0.12246744765673268,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.14734115959538394,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.17407125614108285
+  },
+  "30": {
+   "rms": 0.10790821758922234,
+   "median_abs": 0.07216992327432481,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.03937919433912513,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.1035795430237882
+  },
+  "50": {
+   "rms": 0.042840951222004583,
+   "median_abs": 0.025876351696520694,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.05620807465506214,
+   "top_observer": "Au-21 obs 3",
+   "rms_without_au7": 0.04342254808713462
+  },
+  "100": {
+   "rms": 0.024719643865268634,
+   "median_abs": 0.007230689060279016,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.6549881881973648,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.012699049123816137
+  },
+  "200": {
+   "rms": 0.039921006675816106,
+   "median_abs": 0.027364233773170044,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.23478138452879035,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.03410147332142832
+  },
+  "500": {
+   "rms": 0.048039471293574346,
+   "median_abs": 0.03661038102310599,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.053297145387359975,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.04610664608765919
+  },
+  "1000": {
+   "rms": 0.05061201193804492,
+   "median_abs": 0.03917121250128469,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.04405424567786938,
+   "top_observer": "Au-19 obs 4",
+   "rms_without_au7": 0.049533318505409006
+  }
+ },
+ "true shape, training-mean rotation": {
+  "10": {
+   "rms": 0.8005930693176856,
+   "median_abs": 0.2720361899678895,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.699828327652334,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.4120150112926342
+  },
+  "20": {
+   "rms": 0.13610165989300343,
+   "median_abs": 0.09204531609377886,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.22851396607937943,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.11332134410600131
+  },
+  "30": {
+   "rms": 0.07248914433965578,
+   "median_abs": 0.05219253860879114,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.04863500524787646,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.06922670492994835
+  },
+  "50": {
+   "rms": 0.02926534412650711,
+   "median_abs": 0.019406207792540264,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.04852045839975372,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.029456316722636572
+  },
+  "100": {
+   "rms": 0.01875406229644723,
+   "median_abs": 0.0047482788972835754,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.5117088673658423,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.010486801971999199
+  },
+  "200": {
+   "rms": 0.02912790767762583,
+   "median_abs": 0.01944151774849978,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.13474947514299407,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.02644844383087653
+  },
+  "500": {
+   "rms": 0.035397725172512766,
+   "median_abs": 0.02559361688757955,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.054209242510771714,
+   "top_observer": "Au-1 obs 4",
+   "rms_without_au7": 0.034916884492966246
+  },
+  "1000": {
+   "rms": 0.03751753282204113,
+   "median_abs": 0.02652501619625458,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.05525251776442612,
+   "top_observer": "Au-1 obs 4",
+   "rms_without_au7": 0.03727129783067413
+  }
+ },
+ "true shape, stellar rotation": {
+  "10": {
+   "rms": 0.2725293695242226,
+   "median_abs": 0.11990913432421285,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.3110764714412555,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.20759655994217563
+  },
+  "20": {
+   "rms": 0.07060002271758173,
+   "median_abs": 0.04295649691203113,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.25264265603240965,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.06001487729459079
+  },
+  "30": {
+   "rms": 0.040837499565380325,
+   "median_abs": 0.024222575411473435,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.21051222115582918,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.03716237336019361
+  },
+  "50": {
+   "rms": 0.01750055940050744,
+   "median_abs": 0.008510766466593767,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.1671059190586785,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.01620480107634579
+  },
+  "100": {
+   "rms": 0.02013665771587427,
+   "median_abs": 0.002240368093399614,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.85105684337898,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.004929186485299906
+  },
+  "200": {
+   "rms": 0.022065561081966948,
+   "median_abs": 0.008698114781769739,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.6013623067209177,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.013992970742764236
+  },
+  "500": {
+   "rms": 0.02046009257812399,
+   "median_abs": 0.012535553887736972,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.19361498033811442,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.018800383019818897
+  },
+  "1000": {
+   "rms": 0.02018511863769251,
+   "median_abs": 0.01325970035495272,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.17713127330794,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.02005181272894669
+  }
+ },
+ "stars as DM": {
+  "10": {
+   "rms": 0.7834856268648923,
+   "median_abs": 0.8029449445534739,
+   "n_zero_rate": 3,
+   "share_of_squared_error_top_observer": 0.011978405865504263,
+   "top_observer": "Au-1 obs 3",
+   "rms_without_au7": 0.7785251857547215
+  },
+  "20": {
+   "rms": 0.40120965862845565,
+   "median_abs": 0.35101140627720834,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.023526876776287103,
+   "top_observer": "Au-25 obs 2",
+   "rms_without_au7": 0.39851831079847916
+  },
+  "30": {
+   "rms": 0.24260196093534622,
+   "median_abs": 0.18820716846889152,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.02876858045780302,
+   "top_observer": "Au-17 obs 2",
+   "rms_without_au7": 0.24159368662248903
+  },
+  "50": {
+   "rms": 0.10245658418838575,
+   "median_abs": 0.06172909706132301,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.05369551797805936,
+   "top_observer": "Au-17 obs 6",
+   "rms_without_au7": 0.1015120452138241
+  },
+  "100": {
+   "rms": 0.038410429638328976,
+   "median_abs": 0.030685459322662867,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.05109849283213122,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.037640072852597725
+  },
+  "200": {
+   "rms": 0.08143212814086685,
+   "median_abs": 0.07326121377116235,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.03452303635758559,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.08150088925232482
+  },
+  "500": {
+   "rms": 0.10881678958983493,
+   "median_abs": 0.09255574041058978,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.029407965462913487,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.10900483041945491
+  },
+  "1000": {
+   "rms": 0.11720175212234968,
+   "median_abs": 0.09823066578571138,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.02800130477006022,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.11746442006329257
+  }
+ },
+ "stars as DM (no errors)": {
+  "10": {
+   "rms": 0.7652249159024753,
+   "median_abs": 0.7757947429522467,
+   "n_zero_rate": 6,
+   "share_of_squared_error_top_observer": 0.01255691304989136,
+   "top_observer": "Au-1 obs 3",
+   "rms_without_au7": 0.7605681773019827
+  },
+  "20": {
+   "rms": 0.3758668548642784,
+   "median_abs": 0.3227360056617119,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.02343073549599157,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.37043020373540914
+  },
+  "30": {
+   "rms": 0.2149437369705381,
+   "median_abs": 0.17469983537443967,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.03527528363150237,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.21108480947153244
+  },
+  "50": {
+   "rms": 0.07924753862007987,
+   "median_abs": 0.04770952297843106,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06311993285196976,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.07600144691753767
+  },
+  "100": {
+   "rms": 0.044006209103493954,
+   "median_abs": 0.03764694634836985,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.052694776240358496,
+   "top_observer": "Au-30 obs 7",
+   "rms_without_au7": 0.04346581862330684
+  },
+  "200": {
+   "rms": 0.07785501334195702,
+   "median_abs": 0.06962618504960538,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.02544932782232991,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.07742207435219893
+  },
+  "500": {
+   "rms": 0.09537953069041338,
+   "median_abs": 0.08116484714100947,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.02535973952207804,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.09449402414725161
+  },
+  "1000": {
+   "rms": 0.10030413751053735,
+   "median_abs": 0.08309278562080624,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.025088537900290347,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.09928531947426493
+  }
+ },
+ "SHM": {
+  "10": {
+   "rms": 1.1685997890187263,
+   "median_abs": 0.5885842994374364,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10449759446715667,
+   "top_observer": "Au-1 obs 1",
+   "rms_without_au7": 1.2028811144160616
+  },
+  "20": {
+   "rms": 0.2160375564415977,
+   "median_abs": 0.1386849539220381,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10098679299151937,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.20597167231333968
+  },
+  "30": {
+   "rms": 0.14861192892992772,
+   "median_abs": 0.07774758102979273,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10784634768487299,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.13991320388525672
+  },
+  "50": {
+   "rms": 0.07691521264709453,
+   "median_abs": 0.04987459452862708,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.0887526482150705,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.07317610607866508
+  },
+  "100": {
+   "rms": 0.02781290998417796,
+   "median_abs": 0.01722806959103107,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10083272101481508,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.028253986991718744
+  },
+  "200": {
+   "rms": 0.04645456865560179,
+   "median_abs": 0.03122256055692374,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.0897134219392059,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.04486379936729396
+  },
+  "500": {
+   "rms": 0.06187825825729858,
+   "median_abs": 0.0372477061174194,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.07091346541038665,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.059805433001283215
+  },
+  "1000": {
+   "rms": 0.06661811632083765,
+   "median_abs": 0.04163007345658076,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.066576698472942,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.06455835976555171
+  }
+ },
+ "Gaussian: training mean": {
+  "10": {
+   "rms": 0.7763300045024724,
+   "median_abs": 0.5019625689260602,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.11431680239109131,
+   "top_observer": "Au-1 obs 1",
+   "rms_without_au7": 0.7951235536044035
+  },
+  "20": {
+   "rms": 0.15763593191073,
+   "median_abs": 0.11455012303927903,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10207991099701,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.150370450662239
+  },
+  "30": {
+   "rms": 0.10786717927471226,
+   "median_abs": 0.06788748690082153,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.13133261760756879,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.10030254395205863
+  },
+  "50": {
+   "rms": 0.06071191844051191,
+   "median_abs": 0.039488177232669286,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10617568010744595,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.057140905182712906
+  },
+  "100": {
+   "rms": 0.029846608767970732,
+   "median_abs": 0.014327505577659994,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.11297932538519,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.03050237990612817
+  },
+  "200": {
+   "rms": 0.04176458371709092,
+   "median_abs": 0.02893303066451447,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.17190637941529907,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.04098824525888653
+  },
+  "500": {
+   "rms": 0.05434321519302289,
+   "median_abs": 0.037351894575967326,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.15122282679023727,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.052965978368988885
+  },
+  "1000": {
+   "rms": 0.05845303254012932,
+   "median_abs": 0.04118586408777003,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.14462900299057568,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.05699937240667656
+  }
+ },
+ "Gaussian: disc only": {
+  "10": {
+   "rms": 1.2124506386870952,
+   "median_abs": 0.4839075938502682,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.1783073912525027,
+   "top_observer": "Au-1 obs 1",
+   "rms_without_au7": 1.2464204748135272
+  },
+  "20": {
+   "rms": 0.17938834027314662,
+   "median_abs": 0.13697003531402363,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.07980765876363762,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.1743822908947604
+  },
+  "30": {
+   "rms": 0.11108083837484026,
+   "median_abs": 0.0751710329175656,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.1202602521634903,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.10412000986709888
+  },
+  "50": {
+   "rms": 0.05869983342007351,
+   "median_abs": 0.04031529352573038,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10627583428962897,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.054938694212040035
+  },
+  "100": {
+   "rms": 0.03275465596004927,
+   "median_abs": 0.016074173744903053,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.09267282179154555,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.033527317551344075
+  },
+  "200": {
+   "rms": 0.045065574632287025,
+   "median_abs": 0.03312374846749466,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.16462660781212796,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.04452902897470005
+  },
+  "500": {
+   "rms": 0.05640777081846619,
+   "median_abs": 0.03925085707603532,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.16260826916975304,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.05528194952602265
+  },
+  "1000": {
+   "rms": 0.060091097401451014,
+   "median_abs": 0.041712515033366704,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.16010314141912158,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.05890728766385485
+  }
+ },
+ "Gaussian: stellar rotation, training-mean dispersions": {
+  "10": {
+   "rms": 1.046586669109886,
+   "median_abs": 0.5418479346992973,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.14352322982520468,
+   "top_observer": "Au-1 obs 1",
+   "rms_without_au7": 1.0709238397248846
+  },
+  "20": {
+   "rms": 0.14860779193468238,
+   "median_abs": 0.0746024581210184,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.11102793211087209,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.14604789729052958
+  },
+  "30": {
+   "rms": 0.08092840068633064,
+   "median_abs": 0.03727547877797466,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.13532239672402885,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.07797184279786222
+  },
+  "50": {
+   "rms": 0.043426893077507946,
+   "median_abs": 0.026943266154663692,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.09248239790129832,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.041757589462831445
+  },
+  "100": {
+   "rms": 0.03291780159518244,
+   "median_abs": 0.017203774253157222,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.11259816812041483,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.03347748262663958
+  },
+  "200": {
+   "rms": 0.04195150694533452,
+   "median_abs": 0.018388856578285817,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.25111225727729414,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.041372919843102124
+  },
+  "500": {
+   "rms": 0.04994516103894049,
+   "median_abs": 0.018861137910852976,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.27902908164781304,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.04915707763147018
+  },
+  "1000": {
+   "rms": 0.05262706545439925,
+   "median_abs": 0.01972499225523716,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.2820386567136047,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.051959077075181735
+  }
+ },
+ "Gaussian: training-mean rotation, stellar dispersions": {
+  "10": {
+   "rms": 0.6566908438750927,
+   "median_abs": 0.40149091939231946,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06341493830713565,
+   "top_observer": "Au-14 obs 2",
+   "rms_without_au7": 0.6405056191230944
+  },
+  "20": {
+   "rms": 0.15997078263728395,
+   "median_abs": 0.11195757948678181,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.20638876945381363,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.1403621661985691
+  },
+  "30": {
+   "rms": 0.10472604460308312,
+   "median_abs": 0.0734941958524179,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.18038452425832727,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.09447997233050015
+  },
+  "50": {
+   "rms": 0.05740019249176861,
+   "median_abs": 0.037151886894603525,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10042480033642104,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.054234684572000494
+  },
+  "100": {
+   "rms": 0.024607310468184745,
+   "median_abs": 0.015008388005513962,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06730289028163727,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.0249806176952002
+  },
+  "200": {
+   "rms": 0.03726209254998373,
+   "median_abs": 0.027982807010498156,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06930612287447799,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.035767195664156336
+  },
+  "500": {
+   "rms": 0.050063305449892126,
+   "median_abs": 0.03621342739222999,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.0719158785581993,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.04793187516413818
+  },
+  "1000": {
+   "rms": 0.05411179083005988,
+   "median_abs": 0.040331930285891715,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.07058009865233972,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.05186716224305525
+  }
+ },
+ "Gaussian: stars only": {
+  "10": {
+   "rms": 0.7988186159440114,
+   "median_abs": 0.42075605426149176,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.08747938148610657,
+   "top_observer": "Au-14 obs 2",
+   "rms_without_au7": 0.816248402785351
+  },
+  "20": {
+   "rms": 0.11922384590878089,
+   "median_abs": 0.06867102554697418,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.07889060592806509,
+   "top_observer": "Au-30 obs 0",
+   "rms_without_au7": 0.12088158599344018
+  },
+  "30": {
+   "rms": 0.06431866561938594,
+   "median_abs": 0.03452465118135234,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06555953696211876,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.06290812736984532
+  },
+  "50": {
+   "rms": 0.0381261417100745,
+   "median_abs": 0.02224480088520403,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.12662136915103514,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.03543360606067595
+  },
+  "100": {
+   "rms": 0.02669609965766023,
+   "median_abs": 0.015927712850136888,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.0717946490302677,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.02724151924481499
+  },
+  "200": {
+   "rms": 0.03193348196273445,
+   "median_abs": 0.018909982598229902,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.15992875420867375,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.031761169512408004
+  },
+  "500": {
+   "rms": 0.03762285959752613,
+   "median_abs": 0.018278879367747247,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.17695173722709656,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.03702975267092378
+  },
+  "1000": {
+   "rms": 0.03954964929197229,
+   "median_abs": 0.018079666762296,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.17864459371175054,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.03898197929756976
+  }
+ },
+ "Gaussian: stars + disc": {
+  "10": {
+   "rms": 0.8060785745441288,
+   "median_abs": 0.366891397302605,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.11666912715616289,
+   "top_observer": "Au-1 obs 1",
+   "rms_without_au7": 0.8247720219778183
+  },
+  "20": {
+   "rms": 0.13022691961117536,
+   "median_abs": 0.09149000956797715,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06585487795826823,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.13243147145988143
+  },
+  "30": {
+   "rms": 0.07312581844827251,
+   "median_abs": 0.04929368802547285,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06129486151396636,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.07165460683790395
+  },
+  "50": {
+   "rms": 0.041285526099977536,
+   "median_abs": 0.023566600231661572,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.10437340044581078,
+   "top_observer": "Au-7 obs 7",
+   "rms_without_au7": 0.03876785994955299
+  },
+  "100": {
+   "rms": 0.028678141336085348,
+   "median_abs": 0.015967474229235834,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.07355647593437306,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.0293294698464989
+  },
+  "200": {
+   "rms": 0.03507191804429343,
+   "median_abs": 0.023308357897386167,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.15637055873216751,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.03507456194622284
+  },
+  "500": {
+   "rms": 0.040831814683567585,
+   "median_abs": 0.021577446446449322,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.17656365062325535,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.040470960545226725
+  },
+  "1000": {
+   "rms": 0.04266290592309505,
+   "median_abs": 0.0223584198079268,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.18006438001480257,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.04232125225996683
+  }
+ },
+ "Gaussian: true moments": {
+  "10": {
+   "rms": 0.5719980148241719,
+   "median_abs": 0.36649798502031933,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06656057659487316,
+   "top_observer": "Au-22 obs 1",
+   "rms_without_au7": 0.5805735675156298
+  },
+  "20": {
+   "rms": 0.061216013744947166,
+   "median_abs": 0.03442452439493254,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.22913045621631192,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.05171723638635512
+  },
+  "30": {
+   "rms": 0.04582142476648684,
+   "median_abs": 0.02374721182873557,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.12246142506814696,
+   "top_observer": "Au-19 obs 0",
+   "rms_without_au7": 0.044076228193661485
+  },
+  "50": {
+   "rms": 0.037191862997432705,
+   "median_abs": 0.018781845882714032,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.11729193409866856,
+   "top_observer": "Au-19 obs 0",
+   "rms_without_au7": 0.03778518469327084
+  },
+  "100": {
+   "rms": 0.02145783645690092,
+   "median_abs": 0.011981775840190556,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.05961465023795316,
+   "top_observer": "Au-17 obs 5",
+   "rms_without_au7": 0.021524337519852554
+  },
+  "200": {
+   "rms": 0.01817301564172089,
+   "median_abs": 0.008289550730130046,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.15809609279888895,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.017628646085093805
+  },
+  "500": {
+   "rms": 0.02219330316496118,
+   "median_abs": 0.011317486963604184,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.16486926190751178,
+   "top_observer": "Au-19 obs 4",
+   "rms_without_au7": 0.021840412114833018
+  },
+  "1000": {
+   "rms": 0.02427127722668203,
+   "median_abs": 0.012693133518523636,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.17029947834045028,
+   "top_observer": "Au-19 obs 4",
+   "rms_without_au7": 0.023970502290572376
+  }
+ },
+ "Gaussian: true mean vector and covariance": {
+  "10": {
+   "rms": 0.5743990475444201,
+   "median_abs": 0.37472561199111737,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.06319846323785648,
+   "top_observer": "Au-22 obs 1",
+   "rms_without_au7": 0.5828470532541598
+  },
+  "20": {
+   "rms": 0.05936457484082742,
+   "median_abs": 0.03455414867339912,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.1776840311688166,
+   "top_observer": "Au-7 obs 2",
+   "rms_without_au7": 0.05270010599150021
+  },
+  "30": {
+   "rms": 0.044503909148801375,
+   "median_abs": 0.022804443823256415,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.12164045914127387,
+   "top_observer": "Au-19 obs 0",
+   "rms_without_au7": 0.044407603172538467
+  },
+  "50": {
+   "rms": 0.03724130902320905,
+   "median_abs": 0.018909680658243277,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.11689993988050013,
+   "top_observer": "Au-19 obs 0",
+   "rms_without_au7": 0.0380333834120475
+  },
+  "100": {
+   "rms": 0.021739634705957377,
+   "median_abs": 0.012159261867538962,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.05771289654691602,
+   "top_observer": "Au-17 obs 5",
+   "rms_without_au7": 0.021684682292664955
+  },
+  "200": {
+   "rms": 0.018525034476332893,
+   "median_abs": 0.008065613705390273,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.17888959992516915,
+   "top_observer": "Au-19 obs 5",
+   "rms_without_au7": 0.018223081784938613
+  },
+  "500": {
+   "rms": 0.02259639415270623,
+   "median_abs": 0.011166732719922634,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.19720041051803677,
+   "top_observer": "Au-19 obs 4",
+   "rms_without_au7": 0.02276473773076079
+  },
+  "1000": {
+   "rms": 0.024674168148942865,
+   "median_abs": 0.012343173757740078,
+   "n_zero_rate": 0,
+   "share_of_squared_error_top_observer": 0.2039312772127521,
+   "top_observer": "Au-19 obs 4",
+   "rms_without_au7": 0.024961649654860515
+  }
+ },
+ "_paired_score_resampling_percentage_points": {
+  "true shape, training-mean rotation minus true shape, stellar rotation|10": {
+   "p2.5": 14.036456897019121,
+   "p50": 52.15315453932696,
+   "p97.5": 90.65844477688121,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 15
+  },
+  "true shape, training-mean rotation minus true shape, stellar rotation|20": {
+   "p2.5": 3.3753069122794876,
+   "p50": 6.527959036422477,
+   "p97.5": 9.40420952864208,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "true shape, training-mean rotation minus true shape, stellar rotation|30": {
+   "p2.5": 1.7089103801049699,
+   "p50": 3.1488382682265685,
+   "p97.5": 4.680177468370224,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "true shape, training-mean rotation minus true shape, stellar rotation|50": {
+   "p2.5": 0.3886251771202924,
+   "p50": 1.157768721068404,
+   "p97.5": 1.9684145253809928,
+   "fraction_b_better": 0.9996,
+   "galaxies_b_better": 13
+  },
+  "true shape, training-mean rotation minus true shape, stellar rotation|100": {
+   "p2.5": -0.5768185585399367,
+   "p50": -0.12352513830420873,
+   "p97.5": 0.7408295813259606,
+   "fraction_b_better": 0.3728,
+   "galaxies_b_better": 13
+  },
+  "true shape, training-mean rotation minus true shape, stellar rotation|200": {
+   "p2.5": -0.060178303956669406,
+   "p50": 0.7395518717717249,
+   "p97.5": 1.665328012943553,
+   "fraction_b_better": 0.963,
+   "galaxies_b_better": 13
+  },
+  "true shape, training-mean rotation minus true shape, stellar rotation|500": {
+   "p2.5": 0.780527611058899,
+   "p50": 1.4852803941954262,
+   "p97.5": 2.2616221870991478,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "true shape, training-mean rotation minus true shape, stellar rotation|1000": {
+   "p2.5": 0.9666460572375459,
+   "p50": 1.7286979805888933,
+   "p97.5": 2.517080508030399,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "Gaussian: training mean minus Gaussian: stellar rotation, training-mean dispersions|10": {
+   "p2.5": -49.651232265211476,
+   "p50": -26.191862948030312,
+   "p97.5": 1.8837396283313794,
+   "fraction_b_better": 0.035,
+   "galaxies_b_better": 7
+  },
+  "Gaussian: training mean minus Gaussian: stellar rotation, training-mean dispersions|20": {
+   "p2.5": -2.4498849332936636,
+   "p50": 0.9644040593234093,
+   "p97.5": 5.1726955835504524,
+   "fraction_b_better": 0.6992,
+   "galaxies_b_better": 10
+  },
+  "Gaussian: training mean minus Gaussian: stellar rotation, training-mean dispersions|30": {
+   "p2.5": -0.030966448037234754,
+   "p50": 2.7722022726845235,
+   "p97.5": 5.526615484717626,
+   "fraction_b_better": 0.9736,
+   "galaxies_b_better": 11
+  },
+  "Gaussian: training mean minus Gaussian: stellar rotation, training-mean dispersions|50": {
+   "p2.5": 0.4721400108896821,
+   "p50": 1.7311022703936243,
+   "p97.5": 2.837399339043143,
+   "fraction_b_better": 0.9982,
+   "galaxies_b_better": 12
+  },
+  "Gaussian: training mean minus Gaussian: stellar rotation, training-mean dispersions|100": {
+   "p2.5": -0.6031206106574739,
+   "p50": -0.3124407945177984,
+   "p97.5": 0.030647373131120946,
+   "fraction_b_better": 0.0358,
+   "galaxies_b_better": 4
+  },
+  "Gaussian: training mean minus Gaussian: stellar rotation, training-mean dispersions|200": {
+   "p2.5": -0.7177695905039875,
+   "p50": 0.01157786124182554,
+   "p97.5": 1.0482469092347946,
+   "fraction_b_better": 0.5084,
+   "galaxies_b_better": 10
+  },
+  "Gaussian: training mean minus Gaussian: stellar rotation, training-mean dispersions|500": {
+   "p2.5": -0.7573595474779665,
+   "p50": 0.5078907293362307,
+   "p97.5": 2.085245628350785,
+   "fraction_b_better": 0.7522,
+   "galaxies_b_better": 11
+  },
+  "Gaussian: training mean minus Gaussian: stellar rotation, training-mean dispersions|1000": {
+   "p2.5": -0.7828153494446767,
+   "p50": 0.6643707685641591,
+   "p97.5": 2.4271868608549187,
+   "fraction_b_better": 0.7834,
+   "galaxies_b_better": 12
+  },
+  "Gaussian: training mean minus Gaussian: stars only|10": {
+   "p2.5": -32.94247134849215,
+   "p50": -2.2912211205374566,
+   "p97.5": 27.876365386480693,
+   "fraction_b_better": 0.4486,
+   "galaxies_b_better": 8
+  },
+  "Gaussian: training mean minus Gaussian: stars only|20": {
+   "p2.5": 0.20897510597686061,
+   "p50": 3.9316663168883075,
+   "p97.5": 7.210273719349217,
+   "fraction_b_better": 0.979,
+   "galaxies_b_better": 13
+  },
+  "Gaussian: training mean minus Gaussian: stars only|30": {
+   "p2.5": 2.1891230987524617,
+   "p50": 4.357834191370721,
+   "p97.5": 6.312695685612994,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 15
+  },
+  "Gaussian: training mean minus Gaussian: stars only|50": {
+   "p2.5": 1.2049086783728857,
+   "p50": 2.246159278508614,
+   "p97.5": 3.341207712013907,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "Gaussian: training mean minus Gaussian: stars only|100": {
+   "p2.5": -0.420836556674956,
+   "p50": 0.30483601188330095,
+   "p97.5": 0.9179253190348753,
+   "fraction_b_better": 0.7886,
+   "galaxies_b_better": 9
+  },
+  "Gaussian: training mean minus Gaussian: stars only|200": {
+   "p2.5": 0.15878798212206682,
+   "p50": 0.9939225590569846,
+   "p97.5": 1.6348268291944998,
+   "fraction_b_better": 0.989,
+   "galaxies_b_better": 13
+  },
+  "Gaussian: training mean minus Gaussian: stars only|500": {
+   "p2.5": 0.8100035137960124,
+   "p50": 1.7241526109459318,
+   "p97.5": 2.366673648860221,
+   "fraction_b_better": 0.9996,
+   "galaxies_b_better": 14
+  },
+  "Gaussian: training mean minus Gaussian: stars only|1000": {
+   "p2.5": 0.9962506524983,
+   "p50": 1.9418679842301938,
+   "p97.5": 2.6607196877597286,
+   "fraction_b_better": 0.9998,
+   "galaxies_b_better": 14
+  },
+  "Gaussian: disc only minus Gaussian: stars only|10": {
+   "p2.5": -35.92281254259848,
+   "p50": 38.37336325829158,
+   "p97.5": 121.87047296889111,
+   "fraction_b_better": 0.6932,
+   "galaxies_b_better": 8
+  },
+  "Gaussian: disc only minus Gaussian: stars only|20": {
+   "p2.5": 1.6446232846000255,
+   "p50": 5.988392068241231,
+   "p97.5": 10.376318665493812,
+   "fraction_b_better": 0.9968,
+   "galaxies_b_better": 13
+  },
+  "Gaussian: disc only minus Gaussian: stars only|30": {
+   "p2.5": 2.6288541383627284,
+   "p50": 4.704803782660122,
+   "p97.5": 6.503097000362169,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "Gaussian: disc only minus Gaussian: stars only|50": {
+   "p2.5": 1.0611797305555826,
+   "p50": 2.0312437447552583,
+   "p97.5": 3.123224841740242,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "Gaussian: disc only minus Gaussian: stars only|100": {
+   "p2.5": -0.32287363112827605,
+   "p50": 0.5796982913860218,
+   "p97.5": 1.4064908456888177,
+   "fraction_b_better": 0.8898,
+   "galaxies_b_better": 8
+  },
+  "Gaussian: disc only minus Gaussian: stars only|200": {
+   "p2.5": 0.450978723846798,
+   "p50": 1.3301324522595483,
+   "p97.5": 2.0079930564084876,
+   "fraction_b_better": 0.9976,
+   "galaxies_b_better": 13
+  },
+  "Gaussian: disc only minus Gaussian: stars only|500": {
+   "p2.5": 0.9409959799277982,
+   "p50": 1.925641726607594,
+   "p97.5": 2.64370671957546,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "Gaussian: disc only minus Gaussian: stars only|1000": {
+   "p2.5": 1.0469977987819277,
+   "p50": 2.10513709924334,
+   "p97.5": 2.9014661116941722,
+   "fraction_b_better": 0.9998,
+   "galaxies_b_better": 13
+  },
+  "Gaussian: training mean minus Gaussian: stars + disc|10": {
+   "p2.5": -19.42787403694744,
+   "p50": -2.526336764187259,
+   "p97.5": 16.70778146690638,
+   "fraction_b_better": 0.3952,
+   "galaxies_b_better": 10
+  },
+  "Gaussian: training mean minus Gaussian: stars + disc|20": {
+   "p2.5": -0.6017033720697303,
+   "p50": 2.7351353228785387,
+   "p97.5": 5.9943053698253355,
+   "fraction_b_better": 0.9482,
+   "galaxies_b_better": 11
+  },
+  "Gaussian: training mean minus Gaussian: stars + disc|30": {
+   "p2.5": 1.5089622425104845,
+   "p50": 3.464370861690595,
+   "p97.5": 5.289351839932118,
+   "fraction_b_better": 0.9998,
+   "galaxies_b_better": 11
+  },
+  "Gaussian: training mean minus Gaussian: stars + disc|50": {
+   "p2.5": 0.8317034041305378,
+   "p50": 1.9113254235077424,
+   "p97.5": 3.1348298402131523,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 13
+  },
+  "Gaussian: training mean minus Gaussian: stars + disc|100": {
+   "p2.5": -0.5806176282673433,
+   "p50": 0.10879326307299333,
+   "p97.5": 0.7065649304221788,
+   "fraction_b_better": 0.6188,
+   "galaxies_b_better": 7
+  },
+  "Gaussian: training mean minus Gaussian: stars + disc|200": {
+   "p2.5": -0.11467885927356078,
+   "p50": 0.6723414336952225,
+   "p97.5": 1.247022523523264,
+   "fraction_b_better": 0.9578,
+   "galaxies_b_better": 11
+  },
+  "Gaussian: training mean minus Gaussian: stars + disc|500": {
+   "p2.5": 0.725374468682689,
+   "p50": 1.372393060492938,
+   "p97.5": 1.902335000034571,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 12
+  },
+  "Gaussian: training mean minus Gaussian: stars + disc|1000": {
+   "p2.5": 0.8968522937761899,
+   "p50": 1.6063878360430226,
+   "p97.5": 2.2372128358344607,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 12
+  },
+  "Gaussian: training mean minus Gaussian: training-mean rotation, stellar dispersions|10": {
+   "p2.5": -10.16428884959377,
+   "p50": 10.63794367414031,
+   "p97.5": 37.595256337719114,
+   "fraction_b_better": 0.8126,
+   "galaxies_b_better": 9
+  },
+  "Gaussian: training mean minus Gaussian: training-mean rotation, stellar dispersions|20": {
+   "p2.5": -4.017695563425231,
+   "p50": -0.24738952952954724,
+   "p97.5": 3.9707103216934247,
+   "fraction_b_better": 0.453,
+   "galaxies_b_better": 8
+  },
+  "Gaussian: training mean minus Gaussian: training-mean rotation, stellar dispersions|30": {
+   "p2.5": -1.2528621838299348,
+   "p50": 0.30170053623205656,
+   "p97.5": 2.1120492290759803,
+   "fraction_b_better": 0.6418,
+   "galaxies_b_better": 9
+  },
+  "Gaussian: training mean minus Gaussian: training-mean rotation, stellar dispersions|50": {
+   "p2.5": -0.03232641360844387,
+   "p50": 0.3369637857292489,
+   "p97.5": 0.7006913052460322,
+   "fraction_b_better": 0.9642,
+   "galaxies_b_better": 12
+  },
+  "Gaussian: training mean minus Gaussian: training-mean rotation, stellar dispersions|100": {
+   "p2.5": -0.19648119649190798,
+   "p50": 0.5088560803004639,
+   "p97.5": 1.1410985524416901,
+   "fraction_b_better": 0.9094,
+   "galaxies_b_better": 9
+  },
+  "Gaussian: training mean minus Gaussian: training-mean rotation, stellar dispersions|200": {
+   "p2.5": -0.6778095756951149,
+   "p50": 0.4143984603772563,
+   "p97.5": 1.653038202360708,
+   "fraction_b_better": 0.7068,
+   "galaxies_b_better": 8
+  },
+  "Gaussian: training mean minus Gaussian: training-mean rotation, stellar dispersions|500": {
+   "p2.5": -0.8723450684817728,
+   "p50": 0.37867932258928116,
+   "p97.5": 1.894830345185143,
+   "fraction_b_better": 0.6818,
+   "galaxies_b_better": 10
+  },
+  "Gaussian: training mean minus Gaussian: training-mean rotation, stellar dispersions|1000": {
+   "p2.5": -0.8928630711463228,
+   "p50": 0.38618788846324914,
+   "p97.5": 1.9559165211105738,
+   "fraction_b_better": 0.6814,
+   "galaxies_b_better": 9
+  },
+  "SHM minus Gaussian: stars only|10": {
+   "p2.5": -0.9541531042476548,
+   "p50": 36.36986340616791,
+   "p97.5": 75.50443324573175,
+   "fraction_b_better": 0.9706,
+   "galaxies_b_better": 10
+  },
+  "SHM minus Gaussian: stars only|20": {
+   "p2.5": 3.7785843079277517,
+   "p50": 9.68105667697828,
+   "p97.5": 15.15396237665868,
+   "fraction_b_better": 0.9994,
+   "galaxies_b_better": 12
+  },
+  "SHM minus Gaussian: stars only|30": {
+   "p2.5": 4.524326488252454,
+   "p50": 8.423193337835553,
+   "p97.5": 11.8026966531147,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 14
+  },
+  "SHM minus Gaussian: stars only|50": {
+   "p2.5": 2.3176962025376864,
+   "p50": 3.85172795593506,
+   "p97.5": 5.403634108056178,
+   "fraction_b_better": 1.0,
+   "galaxies_b_better": 15
+  },
+  "SHM minus Gaussian: stars only|100": {
+   "p2.5": -0.5640113446393747,
+   "p50": 0.11378197374455559,
+   "p97.5": 0.7139276728932208,
+   "fraction_b_better": 0.6346,
+   "galaxies_b_better": 9
+  },
+  "SHM minus Gaussian: stars only|200": {
+   "p2.5": 0.470286523493915,
+   "p50": 1.4715226419243939,
+   "p97.5": 2.4775101916543973,
+   "fraction_b_better": 0.9982,
+   "galaxies_b_better": 11
+  },
+  "SHM minus Gaussian: stars only|500": {
+   "p2.5": 0.8551997820279972,
+   "p50": 2.4693214635256466,
+   "p97.5": 4.03854554353812,
+   "fraction_b_better": 0.9994,
+   "galaxies_b_better": 12
+  },
+  "SHM minus Gaussian: stars only|1000": {
+   "p2.5": 0.9578166098937947,
+   "p50": 2.747487858856457,
+   "p97.5": 4.498044642653026,
+   "fraction_b_better": 0.9996,
+   "galaxies_b_better": 11
+  }
+ },
+ "_note": "Paired intervals resample galaxies (5000 draws, seed 99) with every model's out-of-fold predictions held fixed; they do not refit the moment models and so omit their estimation variance. They are pointwise, per mass, without simultaneous coverage.",
+ "_escape_speed_sensitivity_rms": {
+  "Gaussian: stars only": {
+   "500": {
+    "10": 0.6273489092587093,
+    "50": 0.03728524732891252
+   },
+   "600": {
+    "10": 0.9701347534854935,
+    "50": 0.03860559042618291
+   },
+   "544": {
+    "10": 0.7988186159440114,
+    "50": 0.0381261417100745
+   }
+  },
+  "Gaussian: training mean": {
+   "500": {
+    "10": 0.5967824295627637,
+    "50": 0.06043398617340909
+   },
+   "600": {
+    "10": 0.9642725125710812,
+    "50": 0.06077247631795436
+   },
+   "544": {
+    "10": 0.7763300045024724,
+    "50": 0.06071191844051191
+   }
+  }
+ }
+}

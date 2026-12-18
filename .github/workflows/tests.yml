@@ -1,0 +1,52 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unit:
+    name: lint and unit tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install (latest compatible dependencies)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Lint
+        run: python -m ruff check src scripts tests tools
+      - name: Unit tests
+        run: python -m pytest
+
+  reproduce:
+    name: recompute the results and compare with the committed ones
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+      - name: Install the exact versions used for the committed results
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-lock.txt
+          python -m pip install -e . --no-deps
+      - name: Verify the shipped data and results against MANIFEST.sha256
+        run: python tools/manifest.py --check
+      - name: Recompute the statistics from data/derived into an empty directory
+        run: python scripts/03_calibration.py --fast --n-boot 50 --n-perm 50 --out ci_results
+      - name: Compare deterministic outputs with results/
+        run: python tools/check_results.py results ci_results
+      - name: Rebuild the figures that need no particle data
+        run: python scripts/05_figures.py --only fig02 fig03 fig04 fig05 fig06 fig07 fig08 fig09 fig10

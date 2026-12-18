@@ -1,0 +1,17 @@
+model,features,logo_rms,logo_bias,boot_p2.5,boot_p16,boot_p84,boot_p97.5
+SHM (no rotation),mp_mean,37.649,25.924,24.264,30.593,43.855,49.618
+Training mean (no stars),mp_mean,28.212,1.7764e-15,18.142,22.367,34.06,39.617
+Stars = DM (identity),mp_mean,25.705,-17.476,17.561,21.628,28.932,32.371
+"Disc only: OLS(v_c, disc v_phi)",disc,25.54,-0.38626,14.909,19.886,32.818,39.211
+"Control: OLS(<v_phi>, -1<=[Fe/H]<-0.5)",ctl_mean,22.808,0.51656,14.183,17.669,29.051,34.845
+"Control: ridge(moments, -1<=[Fe/H]<-0.5)",ctl_rich,21.105,1.4954,15.313,19.665,29.522,34.644
+OLS(<v_phi>_MP),mp_mean,14.317,-0.0063597,9.2217,11.883,17.141,19.756
+Huber(<v_phi>_MP),mp_mean,14.642,0.67453,,,,
+"OLS(<v_phi>_MP, disc)",mp_mean_disc,15.144,-0.1887,,,,
+Ridge(MP moments),mp_rich,13.205,-0.51874,9.7934,11.915,16.773,20.107
+Ridge(MP moments + disc),mp_rich_disc,14.276,-0.16299,,,,
+GP(<v_phi>_MP),mp_mean,14.572,0.2199,,,,
+"GP, RBF kernel only (<v_phi>_MP)",mp_mean,22.056,1.5876,,,,
+GP(MP moments + disc),mp_rich_disc,15.903,-0.28902,,,,
+Gradient boosting (MP + disc),mp_rich_disc,20.489,-0.02103,,,,
+Random forest (MP + disc),mp_rich_disc,20.399,0.61198,,,,
